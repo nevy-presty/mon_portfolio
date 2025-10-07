@@ -1,0 +1,722 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nevy Presty - Portfolio</title>
+
+    <!-- liens icones -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+    
+    <!-- liens font ou police -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+   
+    <!-- lien fichier css -->
+    <link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+      
+    <!-- Navigation Sidebar -->
+        <nav class="sidebar">
+            <div class="sidebar-profile">
+                <img src="./images/Design sans titre.svg" alt="NEVY PRESTY" class="profile-img">
+            </div>
+            <ul class="sidebar-nav">
+                <li><a href="#home" class="nav-link active"><i class="fas fa-home"></i> HOME</a></li>
+                <li><a href="#about" class="nav-link"><i class="fas fa-user"></i> ABOUT ME</a></li>
+                <li><a href="#resume" class="nav-link"><i class="fas fa-file-alt"></i> RESUME</a></li>
+                <li><a href="#portfolio" class="nav-link"><i class="fas fa-briefcase"></i> PORTFOLIO</a></li>
+                <li><a href="#testimonials" class="nav-link"><i class="fas fa-comments"></i> TESTIMONIALS</a></li>
+                <li><a href="#contact" class="nav-link"><i class="fas fa-envelope"></i> CONTACT</a></li>
+            </ul>
+        </nav>
+
+        <!-- Right Icon Bar -->
+        <div class="right-icon-bar">
+            <div class="icon-dots"></div>
+            <a href="#home" class="icon-link active"><i class="fas fa-home"></i></a>
+            <a href="#about" class="icon-link"><i class="fas fa-user"></i></a>
+            <a href="#resume" class="icon-link"><i class="fas fa-file-alt"></i></a>
+            <a href="#portfolio" class="icon-link"><i class="fas fa-briefcase"></i></a>
+            <a href="#testimonials" class="icon-link"><i class="fas fa-comments"></i></a>
+            <a href="#contact" class="icon-link"><i class="fas fa-paper-plane"></i></a>
+        </div>
+
+        <!-- Mobile Menu Toggle -->
+        <button class="mobile-menu-toggle" id="mobileMenuToggle">
+            <i class="fas fa-bars"></i>
+        </button>
+
+    <!-- Main Content -->
+    <main class="main-content">
+
+        <!-- Home Section -->
+        <section id="home" class="section active">
+            <div class="container-fluid">
+                <div class="row align-items-center min-vh-100">
+                    <div class="col-lg-6">
+                        <div class="hero-content">
+                            <h2 class="hero-greeting animate-fade-up">SALUT !</h2>
+                            <h1 class="hero-name animate-fade-up" style="animation-delay: 0.2s;">JE SUIS NEVY</h1>
+                            <div class="hero-tags">
+                                <span class="tag profession animate-fade-up" style="animation-delay: 0.4s;">DEVELLOPEUR / ENSEIGNANT</span>
+                                <span class="tag cta animate-fade-up" style="animation-delay: 0.6s;">PRET POUR TON NOUVEAU PROJETS</span>
+                            </div>
+                            <p class="hero-description animate-fade-up" style="animation-delay: 0.8s;">
+                                Je suis un étudiant passionnée par le numerique avec plus de 5 ans d'expérience dans les encadrements a domicile des sciences . 
+                                Mon objectif est de transformer vos idées en visuels percutants qui captent l'attention et communiquent votre message de manière efficace.
+                            </p>
+                            <button class="btn btn-dark btn-lg animate-fade-up" style="animation-delay: 1s;">PLUS A PROPOS DE MOI</button>
+                        </div>
+                    </div>
+                    <div class="col-lg-6">
+                        <div class="hero-image animate-fade-left" style="animation-delay: 0.5s;">
+                            <img src="./images/2.svg" alt="Nevy Presty" class="img-fluid rounded-circle">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section> <!--  End Home Section -->
+
+        <!-- About Section -->
+        <section id="about" class="section">
+            <div class="container">
+                <div class="row">
+                    <div class="col-12">
+                        <h2 class="section-title animate-on-scroll">A PROPOS DE MOI</h2>
+                        <p class="section-subtitle animate-on-scroll">je suis nevy presty, Develloppeur / Enseignant</p>
+                        <p class="section-description animate-on-scroll">
+                            Passionnée par le numerique et l'encadrement depuis mon plus jeune âge, j'ai transformé ma passion en une carrière florissante. 
+                            Mon approche créative combine l'esthétique moderne avec une compréhension profonde des besoins de mes clients.
+                        </p>
+                    </div>
+                </div>
+                <div class="row mt-5">
+                    <div class="col-lg-6">
+                        <h3 class="subsection-title animate-on-scroll">Ce que je fais?</h3>
+                        <div class="services">
+                            <div class="service-item animate-on-scroll">
+                                <div class="service-icon">
+                                    <i class="fas fa-palette"></i>
+                                </div>
+                                <div class="service-content">
+                                    <h4>Design Graphique</h4>
+                                    <p>Création de supports imprimés modernes et attractifs</p>
+                                </div>
+                            </div>
+                            <div class="service-item animate-on-scroll">
+                                <div class="service-icon">
+                                    <i class="fas fa-desktop"></i>
+                                </div>
+                                <div class="service-content">
+                                    <h4>Devellopeur Web</h4>
+                                    <p>Conception des site Web, d'interfaces utilisateur intuitives et responsives</p>
+                                </div>
+                            </div>
+                            <div class="service-item animate-on-scroll">
+                                <div class="service-icon">
+                                    <i class="fas fa-chalkboard-teacher""></i>
+                                </div>
+                                <div class="service-content">
+                                    <h4>Enseignant</h4>
+                                    <p>encadrement a domicile dans les cycles primaire college et lycee</p>
+                                </div>
+                            </div>
+                            <div class="service-item animate-on-scroll">
+                                <div class="service-icon">
+                                    <i class="fas fa-laptop"></i>
+                                </div>
+                                <div class="service-content">
+                                    <h4>Formateur</h4>
+                                    <p>Formation a domicile sur l'informatique bureautique ...</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-6">
+                        <h3 class="subsection-title animate-on-scroll">Faits</h3>
+                        <div class="fun-facts">
+                            <div class="fact-item animate-on-scroll">
+                                <span class="fact-number" data-target="5">0</span>
+                                <span class="fact-label">+ ANS EXPERIENCE</span>
+                            </div>
+                            <div class="fact-item animate-on-scroll">
+                                <span class="fact-number" data-target="3">0</span>
+                                <span class="fact-label">PROJETS FAITS</span>
+                            </div>
+                            <div class="fact-item animate-on-scroll">
+                                <span class="fact-number" data-target="20">0</span>
+                                <span class="fact-label">FELICITATION</span>
+                            </div>
+                            <div class="fact-item animate-on-scroll">
+                                <span class="fact-number" data-target="10">0</span>
+                                <span class="fact-label">+ CLIENTS STATISFAITS</span>
+                            </div>
+                            <div class="fact-item animate-on-scroll">
+                                <span class="fact-number" data-target="50">0</span>
+                                <span class="fact-label">FOLLOWERS  SATISFAITS</span>
+                            </div>
+                            <div class="fact-item animate-on-scroll">
+                                <span class="fact-number" data-target="4">0</span>
+                                <span class="fact-label">+ NOUVEAU VIDEOS CHAQUE MOIS</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section><!--End  Home Section -->
+
+        <!-- Resume Section -->
+        <section id="resume" class="section">
+            <!-- container de resume -->
+                    <div class="container">
+                        <h2 class="section-title animate-on-scroll">RESUME</h2>
+                        <div class="row">
+                            <div class="col-lg-6">
+                                <h3 class="subsection-title animate-on-scroll">Education</h3>
+                                <div class="timeline">
+                                    <div class="timeline-item animate-on-scroll">
+                                        <div class="timeline-dot"></div>
+                                        <div class="timeline-content">
+                                            <h4>Licence en Genie Logiciel</h4>
+                                            <span class="timeline-date">2024 - Present</span>
+                                            <p>École Supérieur Technique de l'Informatique et du Commerce</p>
+                                        </div>
+                                    </div>
+                                    <div class="timeline-item animate-on-scroll">
+                                        <div class="timeline-dot"></div>
+                                        <div class="timeline-content">
+                                            <h4>Baccaleaureat serie <i>"C"</i></h4>
+                                            <span class="timeline-date">2018 - 2022</span>
+                                            <p>Lycee de vindoulou</p>
+                                        </div>
+                                    </div>
+                                    <div class="timeline-item animate-on-scroll">
+                                        <div class="timeline-dot"></div>
+                                        <div class="timeline-content">
+                                            <h4>Brevet d'Etude du Premier Cycle</h4>
+                                            <span class="timeline-date">2014 - 2018</span>
+                                            <p>Ecole LE DESTIN</p>
+                                        </div>
+                                    </div>
+                                    <div class="timeline-item animate-on-scroll">
+                                        <div class="timeline-dot"></div>
+                                        <div class="timeline-content">
+                                            <h4>Certificat d'Etude Primaire et Elementaire</h4>
+                                            <span class="timeline-date">2014 - 2018</span>
+                                            <p>Ecole LE DESTIN</p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-lg-6">
+                                <h3 class="subsection-title animate-on-scroll">Experience</h3>
+                                <div class="timeline">
+                                    <div class="timeline-item animate-on-scroll">
+                                        <div class="timeline-dot"></div>
+                                        <div class="timeline-content">
+                                            <h4>Devellopeur freelance</h4>
+                                            <span class="timeline-date">2024 - Présent</span>
+                                            <p>Congo Brazzaville</p>
+                                        </div>
+                                    </div>
+                                    <div class="timeline-item animate-on-scroll">
+                                        <div class="timeline-dot"></div>
+                                        <div class="timeline-content">
+                                            <h4>Designer Graphique</h4>
+                                            <span class="timeline-date">2022 - present</span>
+                                            <p>Independant</p>
+                                        </div>
+                                    </div>
+                                    <div class="timeline-item animate-on-scroll">
+                                        <div class="timeline-dot"></div>
+                                        <div class="timeline-content">
+                                            <h4>Encadremet a domicile</h4>
+                                            <span class="timeline-date">2019 - Présent</span>
+                                            <p>Lycee</p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-lg-6">
+                                <h3 class="subsection-title animate-on-scroll">FORMATION PROFESSIONNEL</h3>
+                                <div class="timeline">
+                                    <div class="timeline-item animate-on-scroll">
+                                        <div class="timeline-dot"></div>
+                                        <div class="timeline-content">
+                                            <h4>Devellopement Web</h4>
+                                            <span class="timeline-date">2022 - 2023</span>
+                                            <p>MJEC</p>
+                                        </div>
+                                    </div>
+                                    <div class="timeline-item animate-on-scroll">
+                                        <div class="timeline-dot"></div>
+                                        <div class="timeline-content">
+                                            <h4>Reseaux Informatique</h4>
+                                            <span class="timeline-date">2022 - 2023</span>
+                                            <p>Edicom</p>
+                                        </div>
+                                    </div>
+                                    <div class="timeline-item animate-on-scroll">
+                                        <div class="timeline-dot"></div>
+                                        <div class="timeline-content">
+                                            <h4>Informatique bureautique</h4>
+                                            <span class="timeline-date">2021 - 2022</span>
+                                            <p>Manu Service</p>
+                                        
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-lg-6">
+                                <h3 class="subsection-title animate-on-scroll">Ce que j'ai appris</h3>
+                                <div class="timeline">
+                                    <div class="timeline-item animate-on-scroll">
+                                        <div class="timeline-dot"></div>
+                                        <div class="timeline-content">
+                                            <h4>Devellopement web</h4>
+                                            <p>comment creer des site internet dynamique et responsives</p>
+                                            <p>travailler en equipe avec des projets collectives</p>
+                                        </div>
+                                    </div>
+                                    <div class="timeline-item animate-on-scroll">
+                                        <div class="timeline-dot"></div>
+                                        <div class="timeline-content">
+                                            <h4>Reseaux Informatique</h4>
+                                            <p>Installation et Configuration de Reseaux LAN</p>
+                                            <p>Cablage, Adressage IP et Interconnexion des Ordinateurs</p>
+                                            <p>Mise en place d'un logiciel de communication (Realpop up)</p>
+                                            <p>Partage de fichiers et des disques reseaux</p>
+                                        </div>
+                                    </div>
+                                    <div class="timeline-item animate-on-scroll">
+                                        <div class="timeline-dot"></div>
+                                        <div class="timeline-content">
+                                            <h4>Informatique Bureautique</h4>
+                                            <p>word</p>
+                                            <p>Excel</p>
+                                            <p>Power point</p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div><br><br><!-- fin de container de resume -->
+
+                                    <!-- container de certificat -->       
+                                    <div class="container">
+                                        <h2 class="section-title animate-on-scroll">MES CERTIFICATS</h2>
+                                        <div class="portfolio-grid">
+                                            <div class="portfolio-item" data-category="print">
+                                                <img src="images/certificat1.png" alt="coursera">
+                                                <div class="portfolio-overlay">
+                                                    <h4>coursera Projects Network</h4>
+                                                    <p>Accomplishment STARK Technique for job Intervieuws</p>
+                                                </div>
+                                            </div>
+                                            <div class="portfolio-item" data-category="web">
+                                                <img src="./images/edicom.jpg" alt="edicom">
+                                                <div class="portfolio-overlay">
+                                                    <h4>Institut Edicom</h4>
+                                                    <p>Reseaux Informatique</p>
+                                                </div>
+                                            </div>
+                                            <div class="portfolio-item" data-category="photo">
+                                                <img src="/images/certificat2.png" alt="EDINBURCH">
+                                                <div class="portfolio-overlay">
+                                                    <h4>THE UNIVERSITY OF EDINBURCH</h4>
+                                                    <p>code Yourself ! An Introduction to Programming</p>
+                                                </div>
+                                            </div>
+                                            <div class="portfolio-item" data-category="print">
+                                                <img src="./images/certificat3.png" alt="google cloud">
+                                                <div class="portfolio-overlay">
+                                                    <h4>GOOGLE CLOUD</h4>
+                                                    <p>google drive</p>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div><br><br><!-- fin de container de certificat -->
+
+                    <!-- container des outils et librairies -->
+                <div class="container">
+                        <h2 class="section-title animate-on-scroll">MES OUTILS & LIBRAIRIES</h2>
+                        <p class="contact-cta animate-on-scroll">les logiciles et langage que j'utilise</p>
+                        
+                        <div class="row">
+                            <div class="col-lg-12">
+                                <div class="contact-info">
+                                    <div class="contact-item animate-on-scroll">
+                                        <div class="contact-icon">
+                                            <i class="fab fa-microsoft"></i>
+                                        </div>
+                                        <p>VS CODE</p>
+                                    </div>
+                                    <div class="contact-item animate-on-scroll">
+                                        <div class="contact-icon">
+                                            <i class="fab fa-microsoft"></i>
+                                        </div>
+                                        <p>CURSOR</p>
+                                    </div>
+                                    <div class="contact-item animate-on-scroll">
+                                        <div class="contact-icon">
+                                            <i class="fas fa-canva"></i>
+                                        </div>
+                                        <p>CANVA</p>
+                                    </div>
+                                    <div class="contact-item animate-on-scroll">
+                                        <div class="contact-icon">
+                                            <i class="fas fa-photoshop"></i>
+                                        </div>
+                                        <p>PHOTOSHOP</p>
+                                    </div>
+                                    <div class="contact-item animate-on-scroll">
+                                        <div class="contact-icon">
+                                            <i class="fas fa-xampp"></i>
+                                        </div>
+                                        <p>XAMPP</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div><br><br> 
+
+                        <div class="row">
+                            <div class="col-lg-12">
+                                <div class="contact-info">
+                                    <div class="contact-item animate-on-scroll">
+                                        <div class="contact-icon">
+                                            <i class="fab fa-html5"></i>
+                                        </div>
+                                        <p>HTML</p>
+                                    </div>
+                                    <div class="contact-item animate-on-scroll">
+                                        <div class="contact-icon">
+                                            <i class="fab fa-css3-alt"></i>
+
+                                        </div>
+                                        <p>CSS</p>
+                                    </div>
+                                    <div class="contact-item animate-on-scroll">
+                                        <div class="contact-icon">
+                                            <i class="fab fa-js"></i>
+                                        </div>
+                                        <p>JAVASCRIPT</p>
+                                    </div>
+                                    <div class="contact-item animate-on-scroll">
+                                        <div class="contact-icon">
+                                            <i class="fab fa-php"></i>
+                                        </div>
+                                        <p>PHP</p>
+                                    </div>
+                                    <div class="contact-item animate-on-scroll">
+                                        <div class="contact-icon">
+                                            <i class="fab fa-sql"></i>
+                                        </div>
+                                        <p>MYSQL</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div><br><br>
+
+                        <div class="row">
+                            <div class="col-lg-12">
+                                <div class="contact-info">
+                                    <div class="contact-item animate-on-scroll">
+                                        <div class="contact-icon">
+                                            <i class="fab fa-bootstrap"></i>
+                                        </div>
+                                        <p>BOOTSTRAP</p>
+                                    </div>
+                                    <div class="contact-item animate-on-scroll">
+                                        <div class="contact-icon">
+                                            <i class="fab fa-github"></i>
+                                        </div>
+                                        <p>GITHUB</p>
+                                    </div>
+                                    <div class="contact-item animate-on-scroll">
+                                        <div class="contact-icon">
+                                            <i class="fab fa-git"></i>
+                                        </div>
+                                        <p>GIT</p>
+                                    </div>
+                                    <div class="contact-item animate-on-scroll">
+                                        <div class="contact-icon">
+                                            <i class="fas fa-wordpress"></i>
+                                        </div>
+                                        <p>WORDPRESS</p>
+                                    </div>
+                                    <div class="contact-item animate-on-scroll">
+                                        <div class="contact-icon">
+                                            <i class="fas fa-pencil"></i>
+                                        </div>
+                                        <p>PENCIL PROJET</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div><br><br>
+
+                        <div class="row">
+                            <div class="col-lg-6">
+                                <div class="contact-info">
+                                    <div class="contact-item animate-on-scroll">
+                                        <div class="contact-icon">
+                                            <i class="fab fa-python"></i>
+                                        </div>
+                                        <p>PYTHON</p>
+                                    </div>
+                                    <div class="contact-item animate-on-scroll">
+                                        <div class="contact-icon">
+                                            <i class="fab fa-java"></i>
+                                        </div>
+                                        <p>JAVA</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                </div><!-- fin de container de outils -->
+        </section>
+
+        <!-- Portfolio Section -->
+        <section id="portfolio" class="section">
+            <div class="container">
+                <h2 class="section-title animate-on-scroll">PORTFOLIO</h2>
+                <div class="portfolio-filters animate-on-scroll">
+                    <button class="filter-btn active" data-filter="all">TOUS</button>
+                    <button class="filter-btn" data-filter="print">PRINT DESIGN</button>
+                    <button class="filter-btn" data-filter="web">SITE WEB</button>
+                    <button class="filter-btn" data-filter="photo">ENCADREMENT</button>
+                </div>
+                <div class="portfolio-grid">
+                    <div class="portfolio-item" data-category="print">
+                        <img src="images/2.png" alt="nevy Design">
+                        <div class="portfolio-overlay">
+                            <h4>Creation logo</h4>
+                            <p>Nevy_Design</p>
+                        </div>
+                    </div>
+                    <div class="portfolio-item" data-category="web">
+                        <img src="./images/site1.png" alt="Web Design">
+                        <div class="portfolio-overlay">
+                            <h4>site Web Estic-GECOM</h4>
+                            <p>UI/UX Design</p>
+                        </div>
+                    </div>
+                    <div class="portfolio-item" data-category="photo">
+                        <img src="/images/english-man-2.png" alt="Photography">
+                        <div class="portfolio-overlay">
+                            <h4>English Session</h4>
+                            <p>encadrement primaire</p>
+                        </div>
+                    </div>
+                    <div class="portfolio-item" data-category="print">
+                        <img src="./images/Post.png" alt="affiche Design">
+                        <div class="portfolio-overlay">
+                            <h4>Post publicitaire</h4>
+                            <p>affice facebook Design</p>
+                        </div>
+                    </div>
+                    <div class="portfolio-item" data-category="web">
+                        <img src="/images/Chicken.png" alt="Web Design">
+                        <div class="portfolio-overlay">
+                            <h4>Site Internet</h4>
+                            <p>Fast Food</p>
+                        </div>
+                    </div>
+                    <div class="portfolio-item" data-category="photo">
+                        <img src="./images/Blue and Yellow Modern Education Logo.png" alt="Photography">
+                        <div class="portfolio-overlay">
+                            <h4>centre d'encadrement</h4>
+                            <p>A domicile</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Testimonials Section -->
+        <section id="testimonials" class="section">
+            <div class="container">
+                <h2 class="section-title animate-on-scroll">TEMOIGNAGES</h2>
+                <div class="row">
+                    <div class="col-lg-6 col-md-6 mb-4">
+                        <div class="testimonial-card animate-on-scroll">
+                            <div class="testimonial-header">
+                                <img src="./images/temoignage1.jpg" alt="linda" class="testimonial-avatar">
+                                <div class="testimonial-info">
+                                    <h4>linda</h4>
+                                    <div class="stars">
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star"></i>
+                                    </div>
+                                </div>
+                            </div>
+                            <p>"Nevy_Presty a transformé notre identité visuelle avec un talent exceptionnel. Son professionnalisme et sa créativité ont dépassé nos attentes."</p>
+                        </div>
+                    </div>
+                    <div class="col-lg-6 col-md-6 mb-4">
+                        <div class="testimonial-card animate-on-scroll">
+                            <div class="testimonial-header">
+                                <img src="./images/temoignage2.jpg" alt="tendresse" class="testimonial-avatar">
+                                <div class="testimonial-info">
+                                    <h4>Tendresse</h4>
+                                    <div class="stars">
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star"></i>
+                                    </div>
+                                </div>
+                            </div>
+                            <p>"Un travail remarquable ! Nevy_Presty capture l'essence de chaque moment avec une sensibilité artistique unique."</p>
+                        </div>
+                    </div>
+                    <div class="col-lg-6 col-md-6 mb-4">
+                        <div class="testimonial-card animate-on-scroll">
+                            <div class="testimonial-header">
+                                <img src="./images/mongondzo.png" alt="Eldy" class="testimonial-avatar">
+                                <div class="testimonial-info">
+                                    <h4>Eldy</h4>
+                                    <div class="stars">
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star"></i>
+                                    </div>
+                                </div>
+                            </div>
+                            <p>"Designer exceptionnelle ! Notre site web n'a jamais eu autant d'impact. Nevy_Presty comprend parfaitement les besoins de ses clients."</p>
+                        </div>
+                    </div>
+                    <div class="col-lg-6 col-md-6 mb-4">
+                        <div class="testimonial-card animate-on-scroll">
+                            <div class="testimonial-header">
+                                <img src="./images/logo pour InspiraCod.png" alt="InspiraCod" class="testimonial-avatar">
+                                <div class="testimonial-info">
+                                    <h4>InspiraCod</h4>
+                                    <div class="stars">
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star"></i>
+                                    </div>
+                                </div>
+                            </div>
+                            <p>"Collaboration parfaite ! Nevy_Presty a su traduire nos idées en créations visuelles époustouflantes. Je recommande vivement ses services."</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="section">
+            <div class="container">
+                <h2 class="section-title animate-on-scroll">CONTACT</h2>
+                <p class="contact-cta animate-on-scroll">Je suis libre pour tout contact!</p>
+                <div class="row justify-content-center">
+                    <div class="col-lg-8">
+                        <div class="contact-info">
+                            <div class="contact-item animate-on-scroll">
+                                <div class="contact-icon">
+                                    <i class="fas fa-globe"></i>
+                                </div>
+                                <p>WWW.PCODEUR.COM</p>
+                            </div>
+                            <div class="contact-item animate-on-scroll">
+                                <div class="contact-icon">
+                                    <i class="fas fa-phone"></i>
+                                </div>
+                                <p>+242 06 767 3817</p>
+                            </div>
+                            <div class="contact-item animate-on-scroll">
+                                <div class="contact-icon">
+                                    <i class="fas fa-share-alt"></i>
+                                </div>
+                                <p>@NEVYPRESTY_DESIGN</p>
+                            </div>
+                            <div class="contact-item animate-on-scroll">
+                                <div class="contact-icon">
+                                    <a href="https://t.me/nevypresty" target="_blank"><i class="fab fa-telegram"></i></a>
+                                </div>
+                                <p>@NEVYPRESTY</p>
+                            </div>
+                            <div class="contact-item animate-on-scroll">
+                                <div class="contact-icon">
+                                    <a href="https://github.com/nevy-web" target="_blank"><i class="fab fa-github"></i></a>
+                                </div>
+                                <p>@NEVYWEB</p>
+                            </div>
+                            <div class="contact-item animate-on-scroll">
+                                <div class="contact-icon">
+                                    <a href="https://www.tiktok.com/@nevy.presty" target="_blank"><i class="fab fa-tiktok"></i></a>
+                                </div>
+                                <p>@NEVH</p>
+                            </div>
+                            <div class="contact-item animate-on-scroll">
+                                <div class="contact-icon">
+                                    <a href="https://www.instagram.com/wordsoflife76/" target="_blank"><i class="fab fa-instagram"></i></a>
+                                </div>
+                                <p>@wordsoflife76</p>
+                            </div>
+                            <div class="contact-item animate-on-scroll">
+                                <div class="contact-icon">
+                                    <a href="https://www.facebook.com/profile.php?id=100090328515894" target="_blank"><i class="fab fa-facebook-f"></i></a>
+                                </div>
+                                <p>@NEVy_PRESTY</p>
+                            </div>
+                            <div class="contact-item animate-on-scroll">
+                                <div class="contact-icon">
+                                    <a href="https://wa.me/242067673817" target="_blank"><i class="fab fa-whatsapp"></i> </a>
+                                </div>
+                                <p>@NEVY</p>
+                            </div>
+                        </div>
+                    </div>
+                    <p class="contact-thanks animate-on-scroll">MERCI POUR VOTRE PATIENCE!</p> 
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Chatbot -->
+    <div class="chatbot-container">
+        <div class="chatbot-toggle" id="chatbotToggle">
+            <i class="fas fa-comments"></i>
+        </div>
+        <div class="chatbot-window" id="chatbotWindow">
+            <div class="chatbot-header">
+                <h5>Kiara IA</h5>
+                <button class="chatbot-close" id="chatbotClose">
+                    <i class="fas fa-times"></i>
+                </button>
+            </div>
+            <div class="chatbot-messages" id="chatbotMessages">
+                <div class="message bot-message">
+                    <div class="message-content">
+                        <p>Bonjour ! Je suis Kiara votre assistant IA. Comment puis-je vous aider aujourd'hui ?</p>
+                    </div>
+                </div>
+            </div>
+            <div class="chatbot-input">
+                <input type="text" id="chatbotInput" placeholder="Tapez votre message...">
+                <button id="chatbotSend">
+                    <i class="fas fa-paper-plane"></i>
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Scripts -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
